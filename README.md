@@ -51,7 +51,7 @@ portfolio/
  
 Email: ladilewy@gmail.com
  
-LinkedIn: ()
+LinkedIn: https://www.linkedin.com/in/lewy-ladi
  
 GitHub: https://github.com/ladilewy-ops
  
